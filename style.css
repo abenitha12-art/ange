@@ -1,0 +1,162 @@
+/* --- Basic Reset & Global Styles --- */
+/* Apply box-sizing globally for easier box model calculations */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: algeria;
+  line-height: 1.6;
+  margin: 0;
+  padding:0;
+  background-color: #f4f4f4; /* Subtle background color */
+  color: #333;
+}
+
+/* Remove default fieldset styling (present in your HTML) */
+fieldset {
+  border: none;
+  padding: 0;
+  margin: 0 auto; /* Center the entire content block on the page */
+  max-width: 800px; /* Limit width for readability */
+}
+
+center {
+  display: block; /* Center tag is deprecated, this helps it behave as a container */
+  text-align: center;
+}
+
+h1, h2 {
+  color:darkgray; /* Consistent header color */
+}
+
+/* --- Navigation Styling (Flexbox, Pseudo-classes) --- */
+nav {
+  display: block;
+  justify-content: center; 
+  background-color:gray;
+  padding: 10px 0;
+
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 5px 15px; /* Padding for click area */
+  margin: 0 5px;
+}
+
+/* Pseudo-class: change color on hover/focus */
+nav a:hover, nav a:focus {
+  background-color:lightgray;
+  border-radius: 4px;
+    cursor: pointer;
+}
+
+/* --- Section & Layout Styling (Box Model) --- */
+section {
+  background: white;
+  margin: 20px 0;
+  padding: 20px; /* Padding inside the border */
+  border: 1px solid #ddd; /* A subtle border */
+  border-radius: 5px;
+}
+
+p {
+  margin-bottom: 15px; /* Margin below paragraphs */
+}
+
+/* Style for the marquee, using a class as an example */
+.intro-marquee {
+  color: #d9534f;
+  font-weight: bold;
+}
+
+/* Update navigation links to use smooth scrolling within the single page */
+nav a {
+  scroll-behavior: smooth;
+}
+
+/* --- Table Styling --- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 15px 0;
+}
+
+th, td {
+  border: 2px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+
+tr:nth-child(even) {
+  background-color: #f2f2f2; /* Zebra-striping */
+}
+
+/* --- Form Styling (Form elements, ID selectors) --- */
+form fieldset {
+  border: 1px solid #ccc;
+  padding: 20px;
+  border-radius: 20px;
+  width:400px;
+}
+
+label {
+  display: block; /* Make labels take up their own line */
+  margin-bottom: 10px;
+}
+
+input, input[type="email"], input[type="password"], input[type="number"], input[type="date"], textarea, select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  background-color: darkgrey;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color:darkgray;
+}
+
+/* --- Footer Styling --- */
+footer {
+  margin-top: 15px;
+  padding: 20px;
+  background-color:darkgray;
+  color: white;
+  text-align: center;
+  height:40px;
+
+ 
+}
+ p7{
+     text-align: center;
+
+  }
+
+
+
+/* --- Media Queries (Responsiveness) --- */
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column; /* Stack navigation links vertically on small screens */
+  }
+  nav a {
+    display: block;
+    margin: 5px 0;
+  }
+  /* Remove center alignment for forms on small screens to use full width better */
+  form center {
+    text-align: left;
+  }
+}
